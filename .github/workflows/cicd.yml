@@ -42,7 +42,7 @@ jobs:
           context: .
           push: true
           tags: |
-            ${{ secrets.DOCKER_USERNAME }}/linkedops:latest
-            ${{ secrets.DOCKER_USERNAME }}/linkedops:${{ github.sha }}
-            ghcr.io/alihassandev1/linkedops:latest
-            ghcr.io/alihassandev1/linkedops:${{ github.sha }}
+            ${{ secrets.DOCKER_USERNAME }}/ecommerce-test-api:latest
+            ${{ secrets.DOCKER_USERNAME }}/ecommerce-test-api:${{ github.sha }}
+            ghcr.io/alihassandev1/ecommerce-test-api:latest
+            ghcr.io/alihassandev1/ecommerce-test-api:${{ github.sha }}
